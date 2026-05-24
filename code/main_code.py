@@ -43,6 +43,8 @@ predicciones = modelo_logit.predict(X_test_tfidf)
 print("--- Reporte de Clasificación ---")
 print(classification_report(y_test, predicciones))
 
+df.to_csv('data.csv', index=False)
+
 
 
 
